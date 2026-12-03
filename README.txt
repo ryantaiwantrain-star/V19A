@@ -1,1 +1,3 @@
-V22: upload all nine files to repository root. Keep netlify.toml build command. Tap 啟用音效 after opening. TDX scheduled arrival minus 3 minutes: warning; arrival to departure: departure warning; departure minus 60 seconds: new warning WAV once. Foreground only; real TDX and iPad audio not tested.
+V24 高鐵列車資訊顯示器
+將 ZIP 解壓縮後，把全部檔案直接上傳至原 GitHub 專案根目錄，Netlify 依 netlify.toml 自動部署。不需要建立資料夾。網頁版可分兩批上傳，先上傳 WAV，再上傳其他檔案。
+開啟網站後點啟用音效。TDX 使用原登入流程。編輯可選目前月台、廣播範圍與音量；連續模擬面板可編排各方向全日班次，儲存後亦適用即時模式。未編排預設北上1、南下2，並非官方月台資訊，請自行核對。全站廣播包含雙方向；目前方向包含所有已編排月台。模擬預設提前10分鐘，音訊原速。整點省略分鐘。iPad 請保持前景，首次需連線完成快取。使用表定時間，不代表實際進站時間。未實機測試 iPad 或 TDX 登入。原有字體需自行匯入。
