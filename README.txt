@@ -1,0 +1,1 @@
+V19 iPad flat deployment: unzip, upload all eight files to the root of a GitHub repository, then import it in Netlify. Use netlify.toml settings (do not override build command). No TDX environment variables required. Enter credentials only on your deployed HTTPS site. Token only remembered until expiry. Scheduled timetable, not live delay. Live TDX and iPad deployment not tested.
