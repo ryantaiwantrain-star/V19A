@@ -1,4 +1,4 @@
 [build]
-  command = "mkdir -p public netlify/functions && cp index.html icon-192.png icon-512.png manifest.webmanifest sw.js public/ && cp trains.mjs netlify/functions/"
+  command = "mkdir -p public netlify/functions && cp index.html icon-192.png icon-512.png manifest.webmanifest sw.js departure.wav public/ && cp trains.mjs netlify/functions/"
   publish = "public"
   functions = "netlify/functions"
